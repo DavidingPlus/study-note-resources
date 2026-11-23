@@ -1,3 +1,10 @@
+#region conda initialize
+# !! Contents within this block are managed by 'conda init' !!
+If (Test-Path "D:\Scoop\apps\miniconda3-py311\current\Scripts\conda.exe") {
+    (& "D:\Scoop\apps\miniconda3-py311\current\Scripts\conda.exe" "shell.powershell" "hook") | Out-String | ?{$_} | Invoke-Expression
+}
+#endregion
+
 # >>> xmake >>>
 if (Test-Path -Path "D:\Scoop\apps\xmake\current\scripts\profile-win.ps1" -PathType Leaf) {
     . "D:\Scoop\apps\xmake\current\scripts\profile-win.ps1"
