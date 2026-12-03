@@ -135,7 +135,7 @@
                 "altGrAliasing": true,
                 "antialiasingMode": "grayscale",
                 "closeOnExit": "automatic",
-                "commandline": "powershell.exe -NoExit -Command \"&{$workspacePath='D:\\Workspace\\lark5\\larksdk-github';$condaExe='D:\\Scoop\\apps\\miniconda3-py311\\current\\Scripts\\conda.exe';Import-Module 'D:\\Microsoft Visual Studio\\2019\\BuildTools\\Common7\\Tools\\Microsoft.VisualStudio.DevShell.dll';Enter-VsDevShell 3ced62c8 -SkipAutomaticLocation -DevCmdArguments '-arch=x64 -host_arch=x64';(& $condaExe 'shell.powershell' 'hook') | Out-String | Invoke-Expression;conda activate larksdk;Set-Location $workspacePath;$env:PATH += ';' + $workspacePath + '\\build\\bin\\Debug'}\"",
+                "commandline": "powershell.exe -NoExit -Command \"&{$workspacePath='D:\\Workspace\\lark5\\larksdk-github';$condaExe='D:\\Scoop\\apps\\miniconda3-py311\\current\\Scripts\\conda.exe';Import-Module 'D:\\Microsoft Visual Studio\\2019\\BuildTools\\Common7\\Tools\\Microsoft.VisualStudio.DevShell.dll';Enter-VsDevShell 3ced62c8 -SkipAutomaticLocation -DevCmdArguments '-arch=x64 -host_arch=x64';(& $condaExe 'shell.powershell' 'hook') | Out-String | Invoke-Expression;conda activate larksdk;Set-Location $workspacePath;$env:PATH += ';' + $workspacePath + '\\build\\bin\\Debug';[Console]::InputEncoding = [System.Text.UTF8Encoding]::new($false);[Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false);$OutputEncoding = [System.Text.UTF8Encoding]::new($false)}\"",
                 "guid": "{5707b5f0-f764-4f99-ace8-ac209324b2db}",
                 "hidden": false,
                 "historySize": 9001,
